@@ -1,0 +1,22 @@
+=== BUSINESS ANALYTICS REPORT ===
+
+1. Sales Analysis:
+- Technology category generates the highest sales (350)
+- Office Supplies shows moderate performance (210)
+- Furniture has the lowest sales (180)
+
+2. Regional Profit Analysis:
+- East region generates higher profit (100)
+- West region has lower profit (75)
+
+3. Key Insights:
+- Technology products are the main revenue driver
+- East region is performing better overall
+- West region may need improvement strategies
+
+4. Recommendations:
+- Focus more on Technology category to maximize revenue
+- Improve performance in West region (marketing, pricing, etc.)
+- Analyze why Furniture category is underperforming
+
+=== END OF REPORT ===
